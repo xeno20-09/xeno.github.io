@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment je travaille — Allégresse CAKPO</title>
+  <meta name="description" content="Méthode de travail d'Allégresse Cakpo : comprendre le besoin, modéliser, construire, vérifier, documenter. Outils, pratiques Laravel et Symfony, structure d'un projet.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav navbar navbar-expand-md fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Allégresse CAKPO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+          <li class="nav-item"><a class="nav-link" href="methode.html">Méthode</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <header class="page-header">
+      <div class="container">
+        <p class="eyebrow">Méthode</p>
+        <h1>Comment je travaille</h1>
+        <p class="section-intro mb-0">
+          Ce que je fais avant d'écrire du code, comment je construis une application, et avec quels
+          outils. C'est la partie qu'on ne voit pas sur une capture d'écran.
+        </p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Ma méthode</p>
+        <h2 class="section-title">Cinq étapes, toujours les mêmes</h2>
+
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>1. Comprendre le besoin</h3>
+              <p class="role">Avant tout</p>
+            </div>
+          </div>
+          <p>
+            Je regarde comment le travail se fait aujourd'hui, avec qui, et où ça bloque. Je note les
+            règles métier qu'on m'énonce, puis je les reformule pour vérifier que j'ai bien compris.
+            Un écran mal compris coûte plus cher qu'une question posée.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>2. Modéliser les données</h3>
+              <p class="role">Tables et relations</p>
+            </div>
+          </div>
+          <p>
+            Je liste les entités, leurs relations et les états possibles d'un dossier. C'est à cette
+            étape que je repère les cas limites : un solde négatif, une date de fin avant le début,
+            un dossier déjà clos.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>3. Construire par petits morceaux</h3>
+              <p class="role">Une fonctionnalité à la fois</p>
+            </div>
+          </div>
+          <p>
+            Migrations, modèles, contrôleurs, écrans : je fais fonctionner un parcours complet avant
+            d'en ajouter un second. Les règles métier vivent dans le code, pas dans la tête de celui
+            qui saisit.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>4. Vérifier</h3>
+              <p class="role">Les cas normaux et les autres</p>
+            </div>
+          </div>
+          <p>
+            Je teste le parcours normal, puis les refus : droits insuffisants, champ vide, valeur
+            incohérente. En Laravel et Symfony, j'écris des tests sur les règles qui comptent plutôt
+            que sur l'affichage.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>5. Documenter</h3>
+              <p class="role">Pour la personne suivante</p>
+            </div>
+          </div>
+          <p>
+            Un fichier <code>README</code> qui dit comment installer, seeder, lancer, et à quoi servent
+            les dossiers. Plus des messages de commit explicites. C'est ce qui fait gagner une journée
+            à celui qui reprend le projet — souvent moi, six mois plus tard.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Outils</p>
+        <h2 class="section-title">Ce que j'utilise</h2>
+        <ul class="chip-list">
+          <li class="chip">PHP 8</li>
+          <li class="chip">Laravel</li>
+          <li class="chip">Symfony</li>
+          <li class="chip">Blade</li>
+          <li class="chip">Twig</li>
+          <li class="chip">MySQL</li>
+          <li class="chip">Eloquent</li>
+          <li class="chip">Doctrine</li>
+          <li class="chip">Bootstrap 5</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">Composer</li>
+          <li class="chip">Git</li>
+          <li class="chip">VS Code</li>
+          <li class="chip">phpMyAdmin</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Cadres de travail</p>
+        <h2 class="section-title">Laravel et Symfony, concrètement</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="meta-box prose">
+              <h2>En Laravel</h2>
+              <ul>
+                <li>Migrations pour le schéma, models Eloquent avec relations et casts.</li>
+                <li>Un contrôleur par ressource, des routes nommées, des <code>FormRequest</code> pour valider.</li>
+                <li>Vues Blade découpées en layouts et partials ; les composants réutilisables restent rares et utiles.</li>
+                <li>Policies et middleware pour les rôles (agent, RH, administration).</li>
+                <li>Seeders et factories pour avoir une base de test réaliste en une commande.</li>
+                <li>File storage et génération de PDF quand le métier l'exige.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="meta-box prose">
+              <h2>En Symfony</h2>
+              <ul>
+                <li>Entités Doctrine, repositories, migrations versionnées.</li>
+                <li>Contrôleurs fins : la logique va dans un service quand elle dépasse trois lignes.</li>
+                <li>Formulaires Symfony avec contraintes de validation, templates Twig par page.</li>
+                <li>Voters pour les droits, sécurité par route.</li>
+                <li>Requêtes personnalisées en DQL quand les jointures deviennent lourdes.</li>
+                <li>Fixtures pour les données de démonstration.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Structure</p>
+        <h2 class="section-title">Comment je range un projet</h2>
+        <div class="prose">
+          <ul class="list-plain">
+            <li><strong>Un dossier par responsabilité</strong> : modèles, contrôleurs, requêtes de validation, policies, vues. Pas de logique métier dans les vues.</li>
+            <li><strong>Des noms explicites</strong> : une table <code>demandes</code>, une colonne <code>date_debut</code>, une route <code>demandes.valider</code>. Le code doit se lire sans commentaire.</li>
+            <li><strong>Les règles métier au même endroit</strong> : le calcul d'un solde ou d'une échéance est une méthode testée, pas trois lignes copiées dans deux contrôleurs.</li>
+            <li><strong>Les migrations plutôt que la base modifiée à la main</strong> : le schéma doit pouvoir être recréé ailleurs.</li>
+            <li><strong>Les secrets hors du code</strong> : identifiants de base et clés dans <code>.env</code>, jamais dans le dépôt.</li>
+            <li><strong>Des commits qui racontent</strong> : un commit par intention, un message qui explique le pourquoi.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Principes</p>
+        <h2 class="section-title">Ce que j'évite</h2>
+        <div class="prose">
+          <ul class="list-plain">
+            <li>Ajouter une dépendance pour dix lignes de code.</li>
+            <li>Construire une abstraction avant d'avoir deux cas d'usage qui la justifient.</li>
+            <li>Laisser un formulaire valider ses données dans la vue.</li>
+            <li>Livrer un écran sans avoir testé ce qui se passe quand l'utilisateur se trompe.</li>
+          </ul>
+        </div>
+        <p class="mt-4 mb-0">
+          <a href="projets.html">Voir ce que ça donne sur cinq applications <i class="bi bi-arrow-right"></i></a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p>© <span id="year">2026</span> Allégresse CAKPO</p>
+      <p>Porto-Novo, Bénin · <a href="contact.html">Me contacter</a> · <a href="assets/cv-allegresse-cakpo.pdf" download="CV-Allegresse-CAKPO.pdf">CV (PDF)</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
