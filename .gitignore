@@ -1,0 +1,8 @@
+
+# dossier de travail de l outil
+.freebuff/
+
+# captures de verification locales
+statique-*.png
+pages-*.png
+tpl-*.png

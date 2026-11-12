@@ -1,0 +1,591 @@
+/* ---------------------------------------------------------------------------
+   Portfolio Allégresse CAKPO — styles personnalisés
+   Palette : papier #FAFAF7 · encre #14161A · teal #0E7C6B · gris #6B6F76
+   Typographie : Inter (chargée dans chaque page)
+   Fichiers : index.html · parcours.html · projets.html · contact.html
+              projet-*.html (une page par projet)
+--------------------------------------------------------------------------- */
+
+:root {
+  --paper: #FAFAF7;
+  --surface: #FFFFFF;
+  --ink: #14161A;
+  --muted: #6B6F76;
+  --teal: #0E7C6B;
+  --teal-dark: #0B5F52;
+  --teal-soft: #E7F1EE;
+  --amber: #B45309;
+  --line: #E4E2DC;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  padding-top: 64px;
+}
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
+}
+
+h1, h2, h3 {
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+p {
+  color: var(--muted);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 16px;
+  z-index: 2000;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+/* --- Navigation ---------------------------------------------------------- */
+
+.site-nav {
+  background: rgba(250, 250, 247, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.site-nav.is-scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: 0 1px 0 rgba(20, 22, 26, 0.03);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.navbar-brand:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-nav .nav-link {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+  color: var(--teal);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 3px var(--teal-soft);
+}
+
+/* --- Structure ----------------------------------------------------------- */
+
+.container {
+  max-width: 960px;
+}
+
+.hero {
+  padding: 72px 0 56px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 56px);
+  margin-bottom: 20px;
+}
+
+.hero .lead {
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.55;
+  max-width: 34em;
+}
+
+.hero strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.avatar {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(20, 22, 26, 0.06);
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 80px;
+}
+
+.section-title {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.section-intro {
+  max-width: 44em;
+  margin-bottom: 32px;
+}
+
+/* En-tête des pages intérieures */
+.page-header {
+  padding: 64px 0 24px;
+}
+
+.page-header h1 {
+  font-size: clamp(32px, 5vw, 44px);
+  margin-bottom: 14px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+/* --- Boutons ------------------------------------------------------------- */
+
+.btn-teal,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  border: 1px solid transparent;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn-teal {
+  background: var(--teal);
+  color: #fff;
+}
+
+.btn-teal:hover {
+  background: var(--teal-dark);
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn-ghost {
+  border-color: var(--line);
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.btn-ghost:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+  text-decoration: none;
+}
+
+/* --- Expérience / formation --------------------------------------------- */
+
+.timeline-item {
+  padding: 0 0 28px 22px;
+  border-left: 2px solid var(--line);
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--teal);
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.timeline-head h3 {
+  font-size: 17px;
+  margin: 0 0 2px;
+}
+
+.role {
+  margin: 0;
+  font-size: 14px;
+  color: var(--teal);
+  font-weight: 500;
+}
+
+.dates {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.timeline-item p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+/* --- Compétences --------------------------------------------------------- */
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.chip {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.chip-list--small .chip {
+  font-size: 12px;
+  padding: 3px 11px;
+  color: var(--muted);
+}
+
+/* --- Cartes projet ------------------------------------------------------- */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  color: var(--ink);
+  text-decoration: none;
+  border-color: #cfccc4;
+  box-shadow: 0 10px 30px rgba(20, 22, 26, 0.06);
+  transform: translateY(-2px);
+}
+
+.project-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border-bottom: 1px solid var(--line);
+  background: var(--teal-soft);
+}
+
+.project-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.project-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.project-head h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.project-dates {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.project-body p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.project-more {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--teal);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.projects-note {
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--muted);
+  border-left: 2px solid var(--teal-soft);
+  padding-left: 14px;
+}
+
+.projects-note strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* --- Page 404 ------------------------------------------------------------ */
+
+.code-404 {
+  font-size: clamp(72px, 16vw, 132px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--teal);
+  margin: 0 0 10px;
+}
+
+/* --- Page projet --------------------------------------------------------- */
+
+.project-shot {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.detail-block {
+  margin-bottom: 32px;
+}
+
+.detail-block:last-child {
+  margin-bottom: 0;
+}
+
+.detail-block h2 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.detail-block p {
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+.meta-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.meta-box h2 {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.meta-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.meta-list dt {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.meta-list dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.project-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* --- Contact ------------------------------------------------------------- */
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.contact-list i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--teal-soft);
+  color: var(--teal);
+  font-size: 15px;
+  flex: none;
+}
+
+/* --- Pied de page -------------------------------------------------------- */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* --- Mobile -------------------------------------------------------------- */
+
+@media (max-width: 767.98px) {
+  body {
+    padding-top: 60px;
+  }
+
+  .hero {
+    padding: 40px 0 32px;
+  }
+
+  .hero .row {
+    flex-direction: column-reverse;
+  }
+
+  .avatar {
+    width: 120px;
+    height: 120px;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .page-header {
+    padding: 36px 0 18px;
+  }
+
+  .timeline-head {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .dates {
+    white-space: normal;
+  }
+
+  .site-nav .navbar-collapse {
+    border-top: 1px solid var(--line);
+    margin-top: 10px;
+    padding-top: 8px;
+  }
+}

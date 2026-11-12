@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets — Allégresse CAKPO</title>
+  <meta name="description" content="Cinq applications métier en production : e-Congé, e-Délais, e-Arrêts, e-Contentieux (Cour Suprême du Bénin) et SAC (DGTCP).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projets — Allégresse CAKPO">
+  <meta property="og:description" content="Cinq applications métier en production, dont quatre pour la Cour Suprême du Bénin.">
+  <meta property="og:image" content="assets/img/projects/econge.webp">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav navbar navbar-expand-md fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Allégresse CAKPO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <header class="page-header">
+      <div class="container">
+        <p class="eyebrow">Projets</p>
+        <h1>Ce que j'ai construit</h1>
+        <p class="section-intro mb-0">
+          Cinq applications métier, toutes utilisées en production, dont quatre pour la Cour Suprême
+          du Bénin. Les captures sont celles des versions réellement déployées.
+        </p>
+      </div>
+    </header>
+
+    <section class="section pt-4">
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <a class="project-card" href="projet-econge.html">
+              <img src="assets/img/projects/econge.webp" alt="Tableau de bord RH de l'application e-Congé" class="project-media" loading="lazy">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>e-Congé</h3>
+                  <span class="project-dates">2025</span>
+                </div>
+                <p>
+                  La gestion des congés se faisait sur papier : chaque lettre officielle était retapée à la main.
+                  L'application centralise la demande côté RH, vérifie le solde et génère la lettre en PDF.
+                </p>
+                <ul class="chip-list chip-list--small">
+                  <li class="chip">Laravel 10</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">DOMPDF</li>
+                </ul>
+                <span class="project-more">Voir le projet <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6">
+            <a class="project-card" href="projet-edelais.html">
+              <img src="assets/img/projects/edelais.webp" alt="Suivi des délais de procédure" class="project-media" loading="lazy">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>e-Délais</h3>
+                  <span class="project-dates">2025</span>
+                </div>
+                <p>
+                  Plateforme de suivi des délais de procédure : dossiers, échéances et responsables
+                  centralisés, avec des tableaux filtrables à la place des tableurs partagés.
+                </p>
+                <ul class="chip-list chip-list--small">
+                  <li class="chip">Laravel 10</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">DataTables</li>
+                </ul>
+                <span class="project-more">Voir le projet <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6">
+            <a class="project-card" href="projet-earret.html">
+              <img src="assets/img/projects/earret.webp" alt="Gestion des recours et des arrêts" class="project-media" loading="lazy">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>e-Arrêts</h3>
+                  <span class="project-dates">2025</span>
+                </div>
+                <p>
+                  Gestion des recours et des arrêts rendus : enregistrement, recherche plein texte et
+                  consultation des décisions, pour retrouver un arrêt en quelques secondes.
+                </p>
+                <ul class="chip-list chip-list--small">
+                  <li class="chip">Symfony</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">Twig</li>
+                </ul>
+                <span class="project-more">Voir le projet <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6">
+            <a class="project-card" href="projet-econtentieux.html">
+              <img src="assets/img/projects/econtentieux.webp" alt="Formulaire de dépôt d'un recours en contentieux électoral" class="project-media" loading="lazy">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>e-Contentieux</h3>
+                  <span class="project-dates">2025</span>
+                </div>
+                <p>
+                  Suivi du contentieux électoral : dépôt des requêtes, affectation aux formations de
+                  jugement et suivi du statut de chaque dossier jusqu'à la décision.
+                </p>
+                <ul class="chip-list chip-list--small">
+                  <li class="chip">Symfony</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">Ajax</li>
+                </ul>
+                <span class="project-more">Voir le projet <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6">
+            <a class="project-card" href="projet-sac.html">
+              <img src="assets/img/projects/sac.webp" alt="Suivi et autorisation de change" class="project-media" loading="lazy">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>SAC — Suivi et Autorisation de Change</h3>
+                  <span class="project-dates">2023</span>
+                </div>
+                <p>
+                  Application de suivi et d'autorisation de change pour la Direction Générale du Trésor :
+                  demandes, équivalents en devise et validation par les services habilités.
+                </p>
+                <ul class="chip-list chip-list--small">
+                  <li class="chip">Laravel</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">Bootstrap</li>
+                </ul>
+                <span class="project-more">Voir le projet <i class="bi bi-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+
+        </div>
+
+        <p class="projects-note">
+          Les applications de la Cour Suprême et de la DGTCP sont des applications internes sécurisées :
+          elles ne sont pas accessibles en ligne. Les captures proviennent des versions en production.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p>© <span id="year">2026</span> Allégresse CAKPO</p>
+      <p>Porto-Novo, Bénin · <a href="contact.html">Me contacter</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

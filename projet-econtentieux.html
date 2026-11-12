@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>e-Contentieux — Allégresse CAKPO</title>
+  <meta name="description" content="e-Contentieux : suivi du contentieux électoral à la Cour Suprême du Bénin. Symfony, MySQL, requêtes et formations de jugement.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="e-Contentieux — suivi du contentieux électoral">
+  <meta property="og:image" content="assets/img/projects/econtentieux.webp">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav navbar navbar-expand-md fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Allégresse CAKPO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <header class="page-header">
+      <div class="container">
+        <a class="back-link" href="projets.html"><i class="bi bi-arrow-left"></i> Tous les projets</a>
+        <p class="eyebrow">2025 · Cour Suprême du Bénin</p>
+        <h1>e-Contentieux</h1>
+        <p class="section-intro mb-0">
+          Suivi du contentieux électoral : dépôt des requêtes, affectation aux formations de jugement
+          et suivi du statut de chaque dossier jusqu'à la décision.
+        </p>
+      </div>
+    </header>
+
+    <section class="section pt-4">
+      <div class="container">
+        <img class="project-shot" src="assets/img/projects/econtentieux.webp" alt="Formulaire de dépôt d'un recours en contentieux électoral" width="1200" height="800">
+
+        <div class="row g-4 mt-4">
+          <div class="col-lg-8">
+            <div class="detail-block">
+              <h2>Le problème</h2>
+              <p>
+                Pendant une période électorale, les requêtes arrivent en nombre et il faut savoir à tout
+                moment où en est chaque dossier, et quelle formation de jugement le traite.
+              </p>
+            </div>
+            <div class="detail-block">
+              <h2>Ce que fait l'application</h2>
+              <p>
+                Dépôt des requêtes, affectation aux formations de jugement et suivi du statut de chaque
+                dossier jusqu'à la décision. Les écrans se mettent à jour sans rechargement, pour les agents
+                qui traitent plusieurs dossiers en parallèle.
+              </p>
+            </div>
+            <div class="detail-block">
+              <h2>Mon rôle</h2>
+              <p>
+                Développement de l'application avec Symfony et Twig, avec des échanges Ajax pour la
+                mise à jour des écrans sans rechargement.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="meta-box">
+              <h2>Informations</h2>
+              <ul class="meta-list">
+                <li>
+                  <dt>Année</dt>
+                  <dd>2025</dd>
+                </li>
+                <li>
+                  <dt>Organisation</dt>
+                  <dd>Cour Suprême du Bénin</dd>
+                </li>
+                <li>
+                  <dt>Type</dt>
+                  <dd>Application interne</dd>
+                </li>
+                <li>
+                  <dt>Technologies</dt>
+                  <dd>
+                    <ul class="chip-list chip-list--small mt-2">
+                      <li class="chip">Symfony</li>
+                      <li class="chip">MySQL</li>
+                      <li class="chip">Twig</li>
+                      <li class="chip">Ajax</li>
+                      <li class="chip">Bootstrap</li>
+                    </ul>
+                  </dd>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="projects-note">
+          <strong>Application interne.</strong> Cet outil est utilisé en production par une
+          institution publique ; le code et les données ne sont pas publics. Les captures sont
+          anonymisées. Une présentation détaillée est possible en entretien.
+        </p>
+
+        <nav class="project-nav" aria-label="Navigation entre les projets">
+          <a href="projet-earret.html"><i class="bi bi-arrow-left"></i> e-Arrêts</a>
+          <a href="projet-sac.html">Projet suivant : SAC <i class="bi bi-arrow-right"></i></a>
+        </nav>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p>© <span id="year">2026</span> Allégresse CAKPO</p>
+      <p>Porto-Novo, Bénin · <a href="contact.html">Me contacter</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>e-Arrêts — Allégresse CAKPO</title>
+  <meta name="description" content="e-Arrêts : recours et arrêts rendus de la Cour Suprême du Bénin. Symfony, MySQL, recherche et consultation des décisions.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="e-Arrêts — gestion des recours et des arrêts">
+  <meta property="og:image" content="assets/img/projects/earret.webp">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav navbar navbar-expand-md fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Allégresse CAKPO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <header class="page-header">
+      <div class="container">
+        <a class="back-link" href="projets.html"><i class="bi bi-arrow-left"></i> Tous les projets</a>
+        <p class="eyebrow">2025 · Cour Suprême du Bénin</p>
+        <h1>e-Arrêts</h1>
+        <p class="section-intro mb-0">
+          Recours et arrêts rendus : enregistrement, recherche et consultation des décisions,
+          pour retrouver un arrêt en quelques secondes au lieu de fouiller des registres.
+        </p>
+      </div>
+    </header>
+
+    <section class="section pt-4">
+      <div class="container">
+        <img class="project-shot" src="assets/img/projects/earret.webp" alt="Gestion des recours et des arrêts dans e-Arrêts" width="1200" height="800">
+
+        <div class="row g-4 mt-4">
+          <div class="col-lg-8">
+            <div class="detail-block">
+              <h2>Le problème</h2>
+              <p>
+                Retrouver un arrêt rendu demandait de fouiller des registres et des classeurs :
+                une recherche qui prenait du temps et dépendait de la mémoire de celui qui cherchait.
+              </p>
+            </div>
+            <div class="detail-block">
+              <h2>Ce que fait l'application</h2>
+              <p>
+                Enregistrement des recours et des arrêts rendus, avec une recherche plein texte sur les
+                décisions et une consultation directe de chaque arrêt. L'objectif était de rendre un arrêt
+                retrouvable en quelques secondes.
+              </p>
+            </div>
+            <div class="detail-block">
+              <h2>Mon rôle</h2>
+              <p>
+                Développement de l'application avec Symfony et Twig : enregistrement des recours
+                et des arrêts, recherche et consultation des décisions.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="meta-box">
+              <h2>Informations</h2>
+              <ul class="meta-list">
+                <li>
+                  <dt>Année</dt>
+                  <dd>2025</dd>
+                </li>
+                <li>
+                  <dt>Organisation</dt>
+                  <dd>Cour Suprême du Bénin</dd>
+                </li>
+                <li>
+                  <dt>Type</dt>
+                  <dd>Application interne</dd>
+                </li>
+                <li>
+                  <dt>Technologies</dt>
+                  <dd>
+                    <ul class="chip-list chip-list--small mt-2">
+                      <li class="chip">Symfony</li>
+                      <li class="chip">MySQL</li>
+                      <li class="chip">Twig</li>
+                      <li class="chip">Bootstrap</li>
+                    </ul>
+                  </dd>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="projects-note">
+          <strong>Application interne.</strong> Cet outil est utilisé en production par une
+          institution publique ; le code et les données ne sont pas publics. Les captures sont
+          anonymisées. Une présentation détaillée est possible en entretien.
+        </p>
+
+        <nav class="project-nav" aria-label="Navigation entre les projets">
+          <a href="projet-edelais.html"><i class="bi bi-arrow-left"></i> e-Délais</a>
+          <a href="projet-econtentieux.html">Projet suivant : e-Contentieux <i class="bi bi-arrow-right"></i></a>
+        </nav>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p>© <span id="year">2026</span> Allégresse CAKPO</p>
+      <p>Porto-Novo, Bénin · <a href="contact.html">Me contacter</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
