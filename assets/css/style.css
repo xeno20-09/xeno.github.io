@@ -435,6 +435,73 @@ p {
   font-size: 0.9em;
 }
 
+/* --- Extrait de code ------------------------------------------------------ */
+
+.code-figure {
+  margin: 28px 0 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #F5F4EF;
+}
+
+.code-figure figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  font-size: 12px;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.code-block {
+  margin: 0;
+  padding: 18px 16px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink);
+  tab-size: 4;
+}
+
+.code-block .tok-kw {
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+
+.code-block .tok-str {
+  color: #8C5A2B;
+}
+
+.code-block .tok-var {
+  color: var(--ink);
+}
+
+.code-note {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.code-note code {
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 0.92em;
+}
+
+@media (max-width: 575.98px) {
+  .code-block {
+    font-size: 12px;
+    padding: 14px 12px;
+  }
+}
+
 /* --- Page 404 ------------------------------------------------------------ */
 
 .code-404 {

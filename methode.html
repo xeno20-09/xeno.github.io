@@ -203,6 +203,45 @@
 
     <section class="section">
       <div class="container">
+        <p class="eyebrow">Extrait de code</p>
+        <h2 class="section-title">Une règle métier, en clair</h2>
+        <p class="section-intro">
+          Le contrôle d'une demande de congé, dans une application interne : les dates doivent être
+          cohérentes, la période ne doit pas chevaucher une demande existante, et le solde doit suffire.
+          Tout est vérifié côté serveur, avant l'enregistrement — l'écran ne fait qu'afficher le refus.
+        </p>
+        <figure class="code-figure">
+          <figcaption>
+            <span>app/Services/DemandeDeConge.php</span>
+            <span>PHP 8 · Laravel</span>
+          </figcaption>
+          <pre class="code-block"><code><span class="tok-var">$debut</span>       = Carbon::parse(<span class="tok-var">$saisie</span>[<span class="tok-str">'date_debut'</span>])-&gt;startOfDay();
+<span class="tok-var">$fin</span>         = Carbon::parse(<span class="tok-var">$saisie</span>[<span class="tok-str">'date_fin'</span>])-&gt;startOfDay();
+<span class="tok-var">$jours</span>       = <span class="tok-var">$debut</span>-&gt;diffInDays(<span class="tok-var">$fin</span>) + 1;
+
+<span class="tok-var">$dejaPosee</span>   = <span class="tok-var">$agent</span>-&gt;demandes()
+    -&gt;where(<span class="tok-str">'date_debut'</span>, <span class="tok-str">'&lt;='</span>, <span class="tok-var">$fin</span>)
+    -&gt;where(<span class="tok-str">'date_fin'</span>, <span class="tok-str">'&gt;='</span>, <span class="tok-var">$debut</span>)
+    -&gt;whereNot(<span class="tok-str">'statut'</span>, <span class="tok-str">'rejetee'</span>)
+    -&gt;exists();
+
+<span class="tok-var">$motif</span> = <span class="tok-kw">match</span> (<span class="tok-kw">true</span>) {
+    <span class="tok-var">$fin</span>-&gt;lt(<span class="tok-var">$debut</span>)              =&gt; <span class="tok-str">'La date de fin précède la date de début.'</span>,
+    <span class="tok-var">$dejaPosee</span>                    =&gt; <span class="tok-str">'Une demande couvre déjà cette période.'</span>,
+    <span class="tok-var">$jours</span> &gt; <span class="tok-var">$agent</span>-&gt;solde_conges  =&gt; <span class="tok-str">"Solde insuffisant : {<span class="tok-var">$agent</span>-&gt;solde_conges} jour(s)."</span>,
+    <span class="tok-kw">default</span>                       =&gt; <span class="tok-kw">null</span>,
+};
+
+<span class="tok-kw">if</span> (<span class="tok-var">$motif</span>) {
+    <span class="tok-kw">throw</span> ValidationException::withMessages([<span class="tok-str">'date_debut'</span> =&gt; <span class="tok-var">$motif</span>]);
+}</code></pre>
+        </figure>
+        <p class="code-note">Vingt lignes, une seule responsabilité : décider si la demande peut exister. La création en base vient après, et seulement si <code>$motif</code> est vide.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
         <p class="eyebrow">Principes</p>
         <h2 class="section-title">Ce que j'évite</h2>
         <div class="prose">
